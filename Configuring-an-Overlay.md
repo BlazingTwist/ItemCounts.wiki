@@ -2,11 +2,17 @@
 
 These options are the same for each overlay-type, we will be using the Hotbar overlay as an example.
 
+<br/>
+
 ### Enable / Disable
 
 If you don't want the overlay, this option turns it off.
 
 <img src="https://github.com/BlazingTwist/ItemCounts/blob/master/wiki-resources/ConfiguringAnOverlay_Option_Enable.webp" alt="Image showing the game with the Hotbar overlay enabled and disabled."/>
+
+<br/>
+<br/>
+<br/>
 
 ### Show Item-count
 
@@ -24,6 +30,10 @@ Here's an example of how these options apply:
 
 <img src="https://github.com/BlazingTwist/ItemCounts/blob/master/wiki-resources/ConfiguringAnOverlay_Option_ShowItemCount_Example.webp" alt="Image showing how these options apply in-game."/>
 
+<br/>
+<br/>
+<br/>
+
 ### Items with Durability
 
 For Items with durability (Tools), you can choose if the overlay should show their durability OR how many of them you have.
@@ -36,6 +46,8 @@ For Items with durability (Tools), you can choose if the overlay should show the
 * `GOLD_DIAMOND_NETHERITE` - Overlay shows the durability if the Tool is made from Gold, Diamond or Netherite.
 * `DIAMOND_NETHERITE` - Overlay shows the durability if the Tools is made from Diamond or Netherite.
 
+<br/>
+
 ### Show Durability
 
 This defines when an Items' remaining durability should be visible.
@@ -47,6 +59,8 @@ This defines when an Items' remaining durability should be visible.
 * `DAMAGED` - Durability is shown if the Tool is not fully repaired.
 * `ALMOST_BROKEN` - Durability is shown if the Tool has less than 15% durability remaining.
 
+<br/>
+
 ### Show Icon
 
 This defines when an Items' icon should be shown.
@@ -56,6 +70,8 @@ This defines when an Items' icon should be shown.
 * `NEVER` - Never show the icon.
 * `ALWAYS` - Always show the icon.
 * `WHEN_TEXT_VISIBLE` - Only show the icon if the Item-count or durability text is also shown.
+
+<br/>
 
 ### Overlay Offset
 
