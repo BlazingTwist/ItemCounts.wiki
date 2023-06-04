@@ -85,3 +85,18 @@ There are currently 3 anchor positions:
 * `LEFT` - Anchor marks the left edge of the text, the text grows to the right.
 * `RIGHT` - Anchor marks the right edge of the text, the text grows to the left.
 * `CENTER` - Anchor marks the center of the text, the text grows to the left and right equally.
+
+<br/>
+
+### Overlay Colors
+
+Mod-Version 1.3.0 and above allow you to change the colors for text.
+
+<img src="https://github.com/BlazingTwist/ItemCounts/blob/master/wiki-resources/ConfiguringAnOverlay_Option_Color_Example.webp" alt="Image illustrating how the color config works in-game."/>
+
+There are 4 color options:
+
+* 'Enable custom colors' - Turn this on to use your configured colors, otherwise minecrafts default colors will be used (white for counts and green->red gradient for durability)
+* 'Color for counts' - The color to use for 'normal' text like the item counts.
+* 'Color for max durabiltiy' - The color that will be used when your item has *full* durability remaining.
+* 'Color for min durability' - The color that will be used when your item has *0* durability remaining.
