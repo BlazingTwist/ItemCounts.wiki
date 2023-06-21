@@ -3,6 +3,8 @@ If your version is not in the table, you *should* be fine with downloading any o
 
 |Minecraft|Fabric API|Cloth Config|Mod Menu|
 |:---|:---|:---|:---|
+|1.20.1|[0.83.1+1.20.1](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/4584441)|[v11.0.99](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/4573053)|[7.1.0](https://modrinth.com/mod/modmenu/version/7.1.0)|
+|1.20.0|[0.83.0+1.20](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/4559072)|[v11.0.99](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/4573053)|[7.0.1](https://modrinth.com/mod/modmenu/version/7.0.1)|
 |1.19.4|[0.77.0+1.19.4](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/4474468)|[10.0.96](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/4440460)|[6.1.0-rc.4](https://www.curseforge.com/minecraft/mc-mods/modmenu/files/4441645)|
 |1.19.3|[0.69.1+1.19.3](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/4170872)|[9.0.94](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/4147098)|[5.0.2](https://www.curseforge.com/minecraft/mc-mods/modmenu/files/4159524)|
 |1.19.2|[0.69.0+1.19.2](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/4162908)|[8.2.88](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/3972420)|[4.1.2](https://www.curseforge.com/minecraft/mc-mods/modmenu/files/4145207)|
