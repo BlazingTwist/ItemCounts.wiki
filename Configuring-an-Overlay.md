@@ -100,3 +100,13 @@ There are 4 color options:
 * 'Color for counts' - The color to use for 'normal' text like the item counts.
 * 'Color for max durabiltiy' - The color that will be used when your item has *full* durability remaining.
 * 'Color for min durability' - The color that will be used when your item has *0* durability remaining.
+
+<br/>
+
+### Disabling the Vanilla counts
+
+Mod-Version 1.4.0 and above allow you to disable the vanilla counts. (requested in [#15](https://github.com/BlazingTwist/ItemCounts/issues/15))
+
+Enabling this option, for example, allows you to replace the vanilla counts with the counts of this mod.
+
+<img src="https://github.com/BlazingTwist/ItemCounts/blob/master/wiki-resources/ConfiguringAnOverlay_Option_HideVanillaCount.webp" alt="Image illustrating how to replace the vanilla counts with the mod counts."/>
