@@ -14,6 +14,23 @@ If you don't want the overlay, this option turns it off.
 <br/>
 <br/>
 
+### Hotkeys
+
+Starting in version 1.5.0, the visibility of overlays can be controlled using Hotkeys.
+
+<img src="https://github.com/BlazingTwist/ItemCounts/blob/master/wiki-resources/ConfiguringAnOverlay_Hotkeys.webp" alt="Image showing the config menu search result for 'hotkey'."/>
+
+- `toggle overlay` - when the mapped key is pressed, the overlay is shown/hidden until the key is **pressed again**
+- `enable/disable while held` - when the mapped key is pressed, the overlay is shown/hidden until the key is **released**
+
+Additional notes:  
+You can bind the same key multiple times (this way you can disable one overlay and enable another with the same key, etc.)  
+The 'toggle' state is not saved across restarts, use the 'enable' option for that.
+
+<br/>
+<br/>
+<br/>
+
 ### Show Item-count
 
 This defines when the amount of an Item should be visible.
