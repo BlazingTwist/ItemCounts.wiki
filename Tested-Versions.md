@@ -1,6 +1,6 @@
 Find "known-good" combinations of dependency versions below.  
 If your version is not in the table, you *should* be fine with downloading any other version as long as they're **for Fabric** and for your **version of Minecraft**.  
-❌ indicates incompatible versions.
+❌ Indicates versions that WILL NOT work.
 
 |Minecraft|Fabric API|Cloth Config|Mod Menu|
 |:---|:---|:---|:---|
