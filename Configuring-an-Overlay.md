@@ -29,7 +29,6 @@ The 'toggle' state is not saved across restarts, use the 'enable' option for tha
 
 <br/>
 <br/>
-<br/>
 
 ### Show Item-count
 
