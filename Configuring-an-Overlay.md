@@ -16,7 +16,7 @@ If you don't want the overlay, this option turns it off.
 
 ### Hotkeys
 
-Starting in version 1.5.0, the visibility of overlays can be controlled using Hotkeys.
+Starting in version 1.5.0, the visibility of overlays can be controlled using Hotkeys. (requested in [#25](https://github.com/BlazingTwist/ItemCounts/issues/25))
 
 <img src="https://github.com/BlazingTwist/ItemCounts/blob/master/wiki-resources/ConfiguringAnOverlay_Hotkeys.webp" alt="Image showing the config menu search result for 'hotkey'."/>
 
