@@ -15,3 +15,16 @@ As well as the meaning of 'Hotbar-relative' and 'Crosshair-relative'.
 ### Counting Rules
 On [this page](https://github.com/BlazingTwist/ItemCounts/wiki/Counting-Rules) you learn how to change which items are considered to be 'the same'.  
 For example, if you want to count enchanted tools separately, go here.
+
+<br/>
+
+### Version Changelog
+
+|Since Version|Feature|Reason|
+|---|---|---|
+|1.6.0|Items in Armor slots are counted as well|requested in #29|
+|1.5.0|Overlays can be switched on/off using hotkeys|requested in #25|
+|1.4.0|The vanilla counts can be disabled|requested in #15|
+|1.3.0|The overlay text colors can be configured|requested in #11|
+|1.2.0|New counting Rule: `MORE_THAN_HOTBAR`<br/>Text anchor options (`CENTER` and `RIGHT`)|requested in #8|
+|1.1.0|Counts can optionally be separated based on NBT-Data, the item's name, and remaining durability|requested in #3|
