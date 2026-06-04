@@ -4,6 +4,9 @@ If your version is not in the table, you *should* be fine with downloading any o
 
 |Minecraft|Fabric API|Cloth Config|Mod Menu|
 |:---|:---|:---|:---|
+|26.1.2|[0.148.2+26.1.2](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/8073357)|[v26.1.154](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/7817582)|[v18.0.0-beta.1](https://modrinth.com/mod/modmenu/version/18.0.0-beta.1)|
+|26.1.1|[0.148.2+26.1.2](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/8073357)|[v26.1.154](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/7817582)|[v18.0.0-beta.1](https://modrinth.com/mod/modmenu/version/18.0.0-beta.1)|
+|26.1|[0.148.2+26.1.2](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/8073357)|[v26.1.154](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/7817582)|[v18.0.0-beta.1](https://modrinth.com/mod/modmenu/version/18.0.0-beta.1)|
 |1.21.11|[0.141.3+1.21.11](https://www.curseforge.com/minecraft/mc-mods/fabric-api/files/7570021)|[v21.11.153](https://www.curseforge.com/minecraft/mc-mods/cloth-config/files/7361438)|[v17.0.0](https://modrinth.com/mod/modmenu/version/17.0.0)|
 |1.21.10|[0.135.0+1.21.10](https://modrinth.com/mod/fabric-api/version/0.135.0+1.21.10)|[v20.0.148](https://modrinth.com/mod/cloth-config/version/20.0.148+fabric)|[16.0.0-rc.1](https://modrinth.com/mod/modmenu/version/16.0.0-rc.1)|
 |1.21.9|[0.134.0+1.21.9](https://modrinth.com/mod/fabric-api/version/0.134.0+1.21.9)|[v20.0.148](https://modrinth.com/mod/cloth-config/version/20.0.148+fabric)|[16.0.0-rc.1](https://modrinth.com/mod/modmenu/version/16.0.0-rc.1)|
