@@ -1,5 +1,6 @@
 # Checklist - updating to a new Minecraft version
 
+- verify that the new version introduces breaking changes
 - create a new branch from master, named after the Minecraft version
 - follow this [changelog](https://github.com/BlazingTwist/ItemCounts/commit/7b51b70ab701cccb6915fe02d14681ed6040a868)
 > - update the README.md version
